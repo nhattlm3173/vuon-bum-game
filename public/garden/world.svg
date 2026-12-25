@@ -1,0 +1,373 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="896" height="672" viewBox="0 0 896 672" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="iron" x2=".2" y2="1">
+      <stop stop-color="#7188a5"/><stop offset=".56" stop-color="#415775"/><stop offset="1" stop-color="#324467"/>
+    </linearGradient>
+    <linearGradient id="silver" x2=".25" y2="1">
+      <stop stop-color="#f8ffff"/><stop offset=".42" stop-color="#c1d6e0"/>
+      <stop offset=".64" stop-color="#829bb7"/><stop offset="1" stop-color="#cadce6"/>
+    </linearGradient>
+    <linearGradient id="copper" x2="0" y2="1">
+      <stop stop-color="#ffe693"/><stop offset=".39" stop-color="#f59645"/><stop offset=".72" stop-color="#9d4327"/><stop offset="1" stop-color="#e98532"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".2" y2="1">
+      <stop stop-color="#fffbb5"/><stop offset=".37" stop-color="#ffe66e"/><stop offset=".8" stop-color="#ffa51f"/><stop offset="1" stop-color="#ffd65e"/>
+    </linearGradient>
+    <linearGradient id="cloud" x2=".15" y2="1">
+      <stop stop-color="white"/><stop offset=".5" stop-color="#edfaff"/><stop offset="1" stop-color="#97c4f0"/>
+    </linearGradient>
+    <linearGradient id="ice" x2=".25" y2="1">
+      <stop stop-color="#c6fff8"/><stop offset=".35" stop-color="#67eaff"/><stop offset="1" stop-color="#4883ed"/>
+    </linearGradient>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#534a98"/><stop offset="1" stop-color="#211956"/>
+    </linearGradient>
+    <linearGradient id="marble" x2=".5" y2="1">
+      <stop stop-color="#fffff3"/><stop offset="1" stop-color="#e2dded"/>
+    </linearGradient>
+    <linearGradient id="rose" x2=".2" y2="1">
+      <stop stop-color="#ffd0dc"/><stop offset=".46" stop-color="#fc769c"/><stop offset="1" stop-color="#cc406b"/>
+    </linearGradient>
+    <linearGradient id="leaf" x2=".4" y2="1">
+      <stop stop-color="#faff99"/><stop offset=".36" stop-color="#7af7a7"/><stop offset="1" stop-color="#07ad80"/>
+    </linearGradient>
+    <linearGradient id="mint" x2="0" y2="1">
+      <stop stop-color="#91fff3"/><stop offset="1" stop-color="#53c5c1"/>
+    </linearGradient>
+    <radialGradient id="gem" cx=".32" cy=".23" r=".78">
+      <stop stop-color="#fff"/><stop offset=".17" stop-color="#fee9ff"/><stop offset=".5" stop-color="#dc8bfb"/><stop offset="1" stop-color="#7743d3"/>
+    </radialGradient>
+    <radialGradient id="heart" cx=".29" cy=".25" r=".74">
+      <stop stop-color="#ffebd5"/><stop offset=".34" stop-color="#ff8197"/><stop offset="1" stop-color="#e9324d"/>
+    </radialGradient>
+    <pattern id="stripe" width="25" height="32" patternUnits="userSpaceOnUse" patternTransform="skewX(-30)">
+      <rect width="25" height="32" fill="#293452"/><rect width="13" height="32" fill="#ffbb40"/>
+    </pattern>
+    <pattern id="sugar" width="30" height="32" patternUnits="userSpaceOnUse" patternTransform="skewX(32)">
+      <rect width="30" height="32" fill="#fff4e3"/><rect width="14" height="32" fill="#ff759c"/>
+    </pattern>
+    <g id="bolt">
+      <circle r="5" cy="1.5" fill="#243153"/><circle r="4" fill="url(#silver)"/>
+      <path d="m-1.8 1.8 3.6-3.6" stroke="#4d6281" stroke-width="1.6"/>
+    </g>
+    <path id="star" d="M0-25 8-9 25-6 12 7 15 23 0 15-15 23-12 7-25-6-8-9Z" stroke-width="4"/>
+    <g id="slab">
+      <path d="M8 8H104V104H8Z" fill="currentColor"/>
+      <rect x="9" y="9" width="94" height="91" rx="9"/>
+      <path d="M12 72V20Q12 12 20 12H86" stroke="white" opacity=".47" fill="none" stroke-width="3"/>
+      <path d="M17 97H93Q100 97 100 88V26" stroke="currentColor" opacity=".45" fill="none" stroke-width="4"/>
+    </g>
+    <g id="factory">
+      <use xlink:href="#slab" color="#77849a" fill="#abbac7"/>
+      <path d="M27 24H73M22 80h43" stroke="#8391aa" stroke-width="2" opacity=".5"/>
+      <path d="M18 19h5m66 0h5M18 88h5m66 0h5" stroke="#77849a" stroke-width="5"/>
+    </g>
+    <g id="pipe">
+      <path d="M8 9H104V41H8" fill="url(#copper)" stroke="#292643" stroke-width="4"/>
+      <path d="M8 17H104" stroke="#fff0ad" stroke-width="4"/>
+      <rect x="42" y="5" width="28" height="40" rx="6" fill="url(#iron)" stroke="#292643" stroke-width="4"/>
+      <use xlink:href="#bolt" x="56" y="15"/><use xlink:href="#bolt" x="56" y="34"/>
+    </g>
+    <g id="factory-edge">
+      <path d="M8 8H104V104H8Z" fill="#242d49"/>
+      <path d="M8 12H104V89H8Z" fill="url(#iron)" stroke="#212c4a" stroke-width="4"/>
+      <path d="M8 83H104V101H8Z" fill="url(#stripe)"/>
+      <path d="M8 86H104" stroke="#ffed99" stroke-opacity=".5" stroke-width="3"/>
+    </g>
+    <g id="machine">
+      <rect x="10" y="12" width="92" height="93" rx="11" fill="#233450" stroke="#20223e" stroke-width="4"/>
+      <path d="M16 79h80v19H16z" fill="url(#copper)"/>
+      <path d="M22 81v15m10-15v15m10-15v15m10-15v15m10-15v15m10-15v15m10-15v15m10-15v15" stroke="#733932" stroke-width="5"/>
+      <rect x="10" y="8" width="92" height="78" rx="11" fill="url(#iron)" stroke="#20223e" stroke-width="4"/>
+      <rect x="14" y="12" width="84" height="69" rx="8" stroke="#9dabc1" stroke-width="2" fill="none"/>
+      <use xlink:href="#bolt" x="21" y="19"/><use xlink:href="#bolt" x="91" y="19"/>
+      <use xlink:href="#bolt" x="21" y="74"/><use xlink:href="#bolt" x="91" y="74"/>
+    </g>
+    <g id="puff">
+      <path d="M0 16Q-32 27-34 4Q-35-9-19-12Q-13-34 7-25Q16-23 17-16Q36-16 33 2Q30 21 0 16" fill="#618cd7"/>
+      <path d="M0 10Q-32 22-34 0Q-35-11-19-14Q-13-37 7-28Q16-25 17-18Q36-18 33-2Q30 16 0 10" fill="url(#cloud)"/>
+      <path d="M-20-4Q-12-5-7-12" stroke="#fff" stroke-width="4" fill="none"/>
+    </g>
+    <g id="sky">
+      <path d="M8 8H104V104H8Z" fill="#6194e1"/>
+      <path d="M16 24q20-7 45 0m-27 5h41m5 56h14" fill="none" stroke="#a6e4ff" stroke-width="3" opacity=".6"/>
+      <path d="M29 64h7l3-8 2 8h7l-6 4 2 7-6-5-6 4 2-7Z" fill="#bcf6ff"/>
+    </g>
+    <g id="pillar">
+      <path d="M13 27H99V89Q98 102 81 102H31Q13 102 13 89Z" fill="url(#gold)" stroke="#705188" stroke-width="4"/>
+      <path d="M22 36H90V86Q79 94 56 94T22 86Z" fill="url(#cloud)" stroke="#765e95" stroke-width="4"/>
+      <path d="M28 31V83m12-49v54m15-51v52m16-55v54m12-59v54" stroke="#97aede" stroke-width="5"/>
+      <ellipse cx="56" cy="33" rx="44" ry="29" fill="url(#gold)" stroke="#765e95" stroke-width="4"/>
+      <ellipse cx="56" cy="28" rx="38" ry="21" fill="url(#marble)" stroke="#eca145" stroke-width="3"/>
+      <use xlink:href="#star" transform="translate(56 26) scale(.88 .63)" stroke="#c9774a" fill="url(#gold)"/>
+    </g>
+    <g id="crystal">
+      <path d="M0-38 17-13 13 29 0 36-16 26-18-16Z" fill="url(#ice)" stroke="#443091" stroke-width="4"/>
+      <path d="M0-36 4-8 0 32-11 22-15-13Z" fill="#cefbff"/>
+      <path d="M0-36 4-8 15-14Z" fill="#7c60e0"/>
+      <path d="M0 32 13 27 15-13 4-8Z" fill="#8266ee" opacity=".46"/>
+      <path d="M-13-11-5-10-7 15Z" fill="#72d9ff"/>
+      <path d="M-13-12 4-7 15-13" stroke="#fff" stroke-width="3" fill="none"/>
+    </g>
+    <g id="mine">
+      <path d="M8 8H104V104H8Z" fill="#282150"/>
+      <path d="M10 14 38 5 65 11 94 8 104 31 95 83 79 100 46 89 16 99 9 65Z" fill="url(#night)" stroke="#281d59" stroke-width="4"/>
+      <path d="M9 52 25 23 60 8 30 7 12 14ZM95 17 75 12 94 8Z" fill="#7460b3"/>
+    </g>
+    <g id="watch">
+      <circle cy="3" r="39" stroke="#272f55" stroke-width="5" fill="#b77948"/>
+      <circle r="39" stroke="#38355a" stroke-width="4" fill="url(#gold)"/>
+      <circle r="30" stroke="#8e653a" stroke-width="4" fill="#fff9d9"/>
+      <path d="M0-25v4M0 21v4m-25-25h5m40 0h5" stroke="#cc9037" stroke-width="4"/>
+      <path d="M10-17 0 0l-14-6" fill="none" stroke="#363664" stroke-width="5"/>
+      <circle r="4" fill="#ff7253"/>
+    </g>
+    <g id="wafer">
+      <path d="M11 28Q11 13 25 13H87Q101 13 101 28V87Q101 100 89 100H23Q11 100 11 87Z" fill="#c77841" stroke="#994b46" stroke-width="5"/>
+      <rect x="11" y="9" width="90" height="74" rx="16" fill="#ffcb78" stroke="#994b46" stroke-width="4"/>
+      <path d="M15 67 43 79 72 68 96 77V59H15Z" fill="#ffd792"/>
+      <path d="M20 55 40 75M24 35 64 75M31 18 87 74M54 16 94 56M78 17 95 34M19 33 38 15M18 58 61 16M26 74 84 16M50 74 94 31M75 74 95 53" stroke="#d4814f" stroke-width="5"/>
+    </g>
+    <g id="icecap">
+      <path d="M8 19H104V49Q100 64 92 57T77 51Q72 53 72 70Q71 84 58 78Q53 75 52 61Q50 48 39 53Q34 54 33 63Q28 80 18 66L8 58Z" fill="url(#rose)" stroke="#a44064" stroke-width="3"/>
+      <path d="M14 43Q19 30 37 34T60 32" fill="none" stroke="#ffebde" stroke-width="6"/>
+      <path d="M41 41l5 2m42-14 5 5M55 49l5 6" stroke="#ffffb4" stroke-width="4"/>
+      <path d="M26 52l6-4m46-7 4-7M65 28l5-2" stroke="#74f5eb" stroke-width="4"/>
+    </g>
+    <g id="armor">
+      <path d="M0-39 34-26 29 12Q22 30 0 41Q-25 29-31 9L-35-26Z" fill="#57813e" stroke="#3b5133" stroke-width="5"/>
+      <path d="M0-34 30-22 25 10Q20 24 0 35Q-18 25-26 8L-30-22Z" fill="url(#gold)" stroke="#f5fff1" stroke-width="2"/>
+      <path d="M0-27 22-17 16 11 0 25Z" fill="#eb9335" opacity=".6"/>
+      <path d="m-17-3 17-13L16-3V9L0-3-17 9Z" fill="#ffffc4" stroke="#b87827" stroke-width="2"/>
+    </g>
+    <g id="leaflet">
+      <path d="M-17 20Q-30-14 20-25Q27 19-17 20Z" stroke="#066f5e" stroke-width="4" fill="url(#leaf)"/>
+      <path d="M-17 20 14-16-10 19Z" fill="#1fa863"/>
+      <path d="M-21 23-8 6-9-6M-9 7 6 6" fill="none" stroke="#237c5c" stroke-width="3"/>
+    </g>
+    <g id="lock">
+      <path d="M-15 0V-15Q-15-29 0-29T15-15V0" stroke="#482a4b" stroke-width="14" fill="none"/>
+      <path d="M-15 0V-15Q-15-29 0-29T15-15V0" stroke="#ffe87a" stroke-width="7" fill="none"/>
+      <rect x="-24" y="-9" width="48" height="35" rx="7" fill="url(#gold)" stroke="#6a3947" stroke-width="4"/>
+      <circle cy="5" r="6" fill="#592d48"/><path d="M0 7v9" stroke="#592d48" stroke-width="8"/>
+    </g>
+    <g id="switch">
+      <ellipse rx="39" ry="22" cy="12" fill="#364c6a" stroke="#273150" stroke-width="4"/>
+      <ellipse rx="38" ry="21" cy="6" fill="url(#silver)" stroke="#273150" stroke-width="4"/>
+      <rect x="-27" y="-10" width="54" height="24" rx="10" fill="#ae3943" stroke="#76254b" stroke-width="3"/>
+      <ellipse rx="27" ry="16" cy="-9" fill="url(#heart)" stroke="#74264b" stroke-width="3"/>
+      <path d="M-13-10 0-4 13-10" stroke="#fffcc6" stroke-width="5" fill="none"/>
+    </g>
+  </defs>
+  <!-- Steamworks -->
+  <use xlink:href="#factory"/>
+  <g transform="translate(112)">
+    <use xlink:href="#factory"/>
+    <rect x="21" y="29" width="70" height="49" rx="9" fill="#8192ab"/>
+    <path d="M32 42H80M32 53H80M32 64H80" stroke="#65788b" stroke-width="5"/>
+  </g>
+  <use xlink:href="#factory-edge" x="224"/>
+  <g transform="translate(336)">
+    <use xlink:href="#factory-edge"/><use xlink:href="#pipe" y="9"/>
+    <use xlink:href="#pipe" transform="translate(112 84) rotate(180) scale(1 .75)"/>
+  </g>
+  <g transform="translate(448)">
+    <rect x="8" y="8" width="96" height="96" fill="url(#iron)"/>
+    <path d="M8 24h96M8 40h96M8 56h96M8 72h96M8 88h96" stroke="#263852" stroke-width="5"/>
+    <path d="M8 18H104M8 94H104" stroke="#92bace" stroke-width="9"/>
+    <path d="M8 20H104M8 96H104" stroke="#374f69" stroke-width="4"/>
+  </g>
+  <g transform="translate(560)">
+    <path d="M25 34 45 56 25 78H45L66 56 45 34Z" fill="url(#gold)" stroke="#94612e" stroke-width="3"/>
+    <path d="M54 34 74 56 54 78H71L92 56 71 34Z" fill="#fff4a2" stroke="#b7752e" stroke-width="3"/>
+  </g>
+  <use xlink:href="#machine" x="672"/>
+  <g transform="translate(784)">
+    <use xlink:href="#machine"/>
+    <rect x="18" y="28" width="76" height="36" rx="4" fill="url(#stripe)" stroke="#282843" stroke-width="4"/>
+    <circle cx="56" cy="46" r="19" fill="url(#heart)" stroke="#2c2849" stroke-width="5"/>
+    <path d="M56 36v11m0 9v-1" stroke="#ffffcc" stroke-width="6"/>
+  </g>
+  <!-- Cloud islands -->
+  <g transform="translate(0 112)">
+    <use xlink:href="#slab" color="#c7b7c7" fill="url(#marble)"/>
+    <path d="M20 32V20H32M80 20H92V32M20 78V90H32M80 90H92V78" stroke="#dfb472" stroke-width="2" opacity=".8" fill="none"/>
+  </g>
+  <g transform="translate(112 112)">
+    <use xlink:href="#sky"/>
+    <rect x="8" y="13" width="96" height="86" fill="#846249"/>
+    <path d="M12 15h27v80H12zm31 0h27v80H43zm31 0h27v80H74z" fill="#f5ce93"/>
+    <path d="M15 23v59m31-56v39m31-42v50" stroke="#fff2c0" stroke-width="3"/>
+    <path d="M8 17H104M8 94H104" stroke="#b57738" stroke-width="8"/>
+    <path d="M8 15H104M8 92H104" stroke="#fff094" stroke-width="3"/>
+  </g>
+  <use xlink:href="#sky" x="224" y="112"/>
+  <g transform="translate(336 112)">
+    <use xlink:href="#sky"/>
+    <use xlink:href="#puff" transform="translate(41 45)"/>
+    <use xlink:href="#puff" transform="translate(74 34) scale(.9)"/>
+    <use xlink:href="#puff" transform="translate(56 69) scale(1.4)"/>
+  </g>
+  <use xlink:href="#pillar" x="448" y="112"/>
+  <g transform="translate(616 164)">
+    <path d="M-30 3H30L20 39H-20Z" stroke="#755485" stroke-width="4" fill="url(#gold)"/>
+    <path d="M-16 3V-19L0-37 16-19V3Z" fill="url(#ice)" stroke="#7161a1" stroke-width="4"/>
+    <use xlink:href="#star" transform="scale(.7)" stroke="#945b34" fill="url(#gold)"/>
+  </g>
+  <use xlink:href="#puff" x="728" y="168"/>
+  <g transform="translate(840 170)">
+    <path d="M-35 34V-8C-35-49 35-49 35-8V34Z" stroke="#7c619d" stroke-width="15" fill="#314478"/>
+    <path d="M-35 34V-8C-35-49 35-49 35-8V34" stroke="url(#gold)" stroke-width="9" fill="none"/>
+    <use xlink:href="#star" y="-32" transform="scale(.69)" stroke="#875348" fill="url(#gold)"/>
+  </g>
+  <!-- Crystal caverns and star station -->
+  <g transform="translate(0 224)">
+    <use xlink:href="#slab" fill="#b3ace2" color="#7a79b9"/>
+    <path d="M14 50 40 84 17 93M71 11 90 33 68 45 98 67 98 14Z" fill="#cbc6ed" opacity=".5"/>
+  </g>
+  <g transform="translate(112 224)">
+    <use xlink:href="#mine"/>
+    <use xlink:href="#crystal" transform="translate(35 58) rotate(-30) scale(.84)"/>
+    <use xlink:href="#crystal" transform="translate(73 58) rotate(28) scale(.82)"/>
+    <use xlink:href="#crystal" transform="translate(55 47) scale(1.05)"/>
+  </g>
+  <use xlink:href="#mine" x="224" y="224"/>
+  <g transform="translate(392 280)">
+    <use xlink:href="#crystal" transform="translate(-18) rotate(-31) scale(.8)"/>
+    <use xlink:href="#crystal" transform="rotate(15)"/>
+    <circle cx="17" cy="8" r="12" fill="url(#gem)" stroke="#5136a7" stroke-width="3"/>
+  </g>
+  <g transform="translate(448 224)">
+    <use xlink:href="#slab" color="#8585ac" fill="#ccc7e6"/>
+    <path d="M12 25H100M12 82H100" stroke="#afaccf" stroke-width="4"/>
+    <use xlink:href="#star" transform="translate(56 55) scale(.45)" fill="#e3dcef"/>
+  </g>
+  <g transform="translate(560 224)">
+    <use xlink:href="#machine"/>
+    <path d="M23 15H89L96 47H16Z" fill="#262754" stroke="#d39344" stroke-width="4"/>
+    <path d="M28 18H42L30 43H20ZM49 18H56L43 43H37Z" fill="#758cce"/>
+    <path d="M17 68H95" stroke="#f0b358" stroke-width="8"/>
+    <circle cx="27" cy="63" r="8" fill="#ffffaa" stroke="#ec8731" stroke-width="3"/>
+    <circle cx="85" cy="63" r="8" fill="#ffffaa" stroke="#ec8731" stroke-width="3"/>
+    <use xlink:href="#star" transform="translate(56 58) scale(.68)" stroke="#955731" fill="url(#gold)"/>
+  </g>
+  <g transform="translate(672 224)">
+    <path d="M8 8H104V104H8Z" fill="url(#night)"/>
+    <path d="M24 20V92M56 20V92M88 20V92" stroke="#95624f" stroke-width="17"/>
+    <path d="M8 33H104M8 78H104" stroke="#21203d" stroke-width="16"/>
+    <path d="M8 31H104M8 76H104" stroke="#abb6d3" stroke-width="10"/>
+    <path d="M8 28H104M8 73H104" stroke="#fffbd8" stroke-width="3"/>
+  </g>
+  <use xlink:href="#watch" x="840" y="280"/>
+  <!-- Sweet citadel, lanterns and insignia -->
+  <g transform="translate(0 336)">
+    <use xlink:href="#slab" color="#e9a3b6" fill="#ffe0de"/>
+    <path d="M31 28l6-4M25 40l5 4m34 34 7-4" stroke="#f2b5bd" stroke-width="5"/>
+  </g>
+  <g transform="translate(112 336)">
+    <use xlink:href="#wafer"/>
+    <use xlink:href="#icecap" transform="translate(7 2) scale(.86 .82)"/>
+    <circle cx="67" cy="17" r="13" fill="url(#heart)" stroke="#9f3055" stroke-width="3"/>
+    <path d="M66 9Q70 1 82 3" fill="none" stroke="#42994f" stroke-width="5"/>
+  </g>
+  <g transform="translate(224 336)">
+    <path d="M8 8H104V104H8Z" fill="#c56891"/>
+    <path d="M8 14H104V90H8Z" fill="url(#sugar)"/>
+    <path d="M8 92H104" stroke="#a34775" stroke-width="5"/>
+    <use xlink:href="#icecap"/>
+  </g>
+  <g transform="translate(392 389)">
+    <circle r="38" fill="#ffeed0" stroke="#8b4d68" stroke-width="5"/>
+    <path d="M-12-35Q11-24 0 0Q-1-35 21-30L34-15Q16-25 0 0Q25-22 36 1L32 17Q20 2 0 0Q35 5 17 31L2 36Q17 15 0 0Q14 28-10 35L-29 21Q-7 27 0 0Q-16 31-35 7L-35-12Q-24 4 0 0Q-29-5-27-24Z" fill="url(#rose)"/>
+    <path d="M-27-12Q-23-26-11-27" stroke="#fff" opacity=".8" fill="none" stroke-width="6"/>
+  </g>
+  <g transform="translate(504 394)">
+    <path d="M-7-43H7V-25H-7Z" fill="url(#gold)" stroke="#a76d28" stroke-width="3"/>
+    <rect x="-29" y="-31" width="58" height="62" rx="18" stroke="#764557" stroke-width="4" fill="url(#heart)"/>
+    <path d="M-12-23V22M12-23V22" stroke="#c74538" stroke-width="4"/>
+    <path d="M-26-26H26M-26 26H26" stroke="#ffd653" stroke-width="10"/>
+    <use xlink:href="#star" transform="scale(.69)" fill="#fff9a5" stroke="#ed8628"/>
+  </g>
+  <g transform="translate(616 393)">
+    <path d="M-41-2 0-21 41-2V36H-41Z" fill="url(#marble)" stroke="#835b89" stroke-width="4"/>
+    <path d="M-48 7Q-30-11-32-20L0-45 32-20Q30-13 48 7Z" fill="url(#ice)" stroke="#73568e" stroke-width="4"/>
+    <path d="M-44 6H44M-44 35H44" stroke="#f3b247" stroke-width="7"/>
+    <path d="M-25 16v10M0 16v10M25 16v10" stroke="#7970b2" stroke-width="10"/>
+    <use xlink:href="#star" transform="translate(0 -11) scale(.67)" fill="url(#gold)" stroke="#99485c"/>
+  </g>
+  <use xlink:href="#star" transform="translate(728 391) scale(1.28)" fill="url(#gold)" stroke="#a65b41"/>
+  <use xlink:href="#crystal" x="840" y="392"/>
+  <!-- Playable skills -->
+  <g transform="translate(56 504)">
+    <rect x="-42" y="-48" width="84" height="90" rx="12" fill="#8caa50" stroke="#456343" stroke-width="5"/>
+    <rect x="-38" y="-42" width="76" height="66" rx="10" fill="#527743" stroke="#cde885" stroke-width="4"/>
+    <use xlink:href="#armor" y="-8"/>
+  </g>
+  <g transform="translate(168 504)">
+    <ellipse cy="11" rx="37" ry="28" fill="#22234e"/>
+    <ellipse cy="5" rx="37" ry="28" fill="url(#iron)" stroke="#2d2761" stroke-width="4"/>
+    <ellipse cy="1" rx="29" ry="21" fill="#393079" stroke="#49e6ff" stroke-width="4"/>
+    <path d="M-18 0V-17M18 0V-17" stroke="#ffd75b" stroke-width="10"/>
+    <path d="M4-22-10-4 1-4-5 12 13-10 2-10Z" stroke="#0cb9dc" fill="#cfffff" stroke-width="3"/>
+  </g>
+  <g transform="translate(280 504)">
+    <ellipse cy="25" rx="25" ry="10" fill="url(#gold)" stroke="#854691" stroke-width="4"/>
+    <path d="M0 19V-15" stroke="#945e9b" stroke-width="7"/>
+    <use xlink:href="#star" transform="translate(0 -10) scale(1.12)" fill="url(#gold)" stroke="#7354af"/>
+    <path d="M0-24 6-11 0-3-6-12Z" fill="#ffffd6"/>
+  </g>
+  <use xlink:href="#armor" x="392" y="504"/>
+  <use xlink:href="#leaflet" x="504" y="504"/>
+  <g transform="translate(616 504)">
+    <path d="M-41 27Q-7 39 2-12T42 12M-39-29Q-20-20-27 7T0 13L31-24" stroke="#6b533d" stroke-width="14" fill="none"/>
+    <path d="M-41 27Q-7 39 2-12T42 12M-39-29Q-20-20-27 7T0 13L31-24" stroke="#dbb273" stroke-width="7" fill="none"/>
+    <use xlink:href="#leaflet" transform="translate(-24 -12) rotate(-65) scale(.78)"/>
+    <use xlink:href="#leaflet" transform="translate(29 19) scale(.8)"/>
+  </g>
+  <g transform="translate(728 504)">
+    <path d="M0-35 24-37 4-10 24-11-18 36-8 5-24 6Z" stroke="#2473bb" stroke-width="4" fill="url(#ice)"/>
+  </g>
+  <g transform="translate(840 504)">
+    <circle r="33" fill="url(#ice)" fill-opacity=".64" stroke="#055ea0" stroke-width="4"/>
+    <circle r="29" stroke="#c1ffff" stroke-width="3" fill="none"/>
+    <path d="M-22-10Q-20-20-8-23" stroke="#fff" stroke-width="7" fill="none"/>
+    <circle cx="12" cy="13" r="6" fill="#82e5ff" stroke="white" stroke-width="2"/>
+  </g>
+  <!-- Interactables, supplies and projectile -->
+  <g transform="translate(56 616)">
+    <path d="M-37 35V-10C-37-52 37-52 37-10V35Z" stroke="#1a536b" stroke-width="15" fill="#186463"/>
+    <path d="M-37 35V-10C-37-52 37-52 37-10V35" stroke="url(#gold)" stroke-width="9" fill="none"/>
+    <path d="M-20 0 0-19 20 0H10V21H-10V0Z" fill="url(#leaf)" stroke="#d3ffb0" stroke-width="3"/>
+    <path d="M-38 34H38" stroke="#fff7ab" stroke-width="8"/>
+  </g>
+  <g transform="translate(112 560)">
+    <use xlink:href="#machine"/>
+    <path d="M30 17V78M47 17V78M65 17V78M82 17V78" stroke="#91a7b8" stroke-width="6"/>
+    <use xlink:href="#lock" x="56" y="48"/>
+  </g>
+  <use xlink:href="#switch" x="280" y="616"/>
+  <g transform="translate(392 616)">
+    <path d="M-42 28V-11Q-42-33-25-33H25Q42-33 42-11V28Z" stroke="#592c48" stroke-width="5" fill="url(#rose)"/>
+    <path d="M-29-28V25M29-28V25M-41 0H41" stroke="#ffd759" stroke-width="10"/>
+    <path d="M-41-6H41" stroke="#663252" stroke-width="3"/>
+    <use xlink:href="#lock" transform="translate(0 3) scale(.72)"/>
+  </g>
+  <g transform="translate(504 616)">
+    <path d="M-15-31H15V-17Q34-10 31 11Q28 31 0 31T-31 11Q-34-10-15-17Z" stroke="#7b3b61" stroke-width="4" fill="url(#marble)"/>
+    <path d="M-26-4Q-13 1 0-3T26-4Q35 28 0 28T-26-4" fill="url(#heart)"/>
+    <rect x="-19" y="-37" width="38" height="15" rx="5" fill="url(#copper)" stroke="#803d43" stroke-width="4"/>
+    <path d="M-11 9H11M0-2V20" stroke="#fffad9" stroke-width="8"/>
+  </g>
+  <g transform="translate(616 616)">
+    <rect x="-22" y="-32" width="44" height="64" rx="12" stroke="#1c4264" fill="url(#ice)" stroke-width="5"/>
+    <rect x="-27" y="-36" width="54" height="14" rx="6" fill="url(#gold)" stroke="#77573b" stroke-width="4"/>
+    <rect x="-27" y="22" width="54" height="14" rx="6" fill="url(#gold)" stroke="#77573b" stroke-width="4"/>
+    <path d="M2-17 12-16 0-4 12-4-9 18-4 3-13 3Z" fill="#fffdbc" stroke="#3476af" stroke-width="2"/>
+  </g>
+  <use xlink:href="#lock" x="728" y="616"/>
+  <g transform="translate(840 616)">
+    <path d="M-43-5H24V5H-43Z" fill="white" stroke="#7745b5" stroke-width="3"/>
+    <path d="M19-27Q56 0 19 27Q29 0 19-27Z" fill="url(#gem)" stroke="#4d2d9b" stroke-width="4"/>
+    <path d="M-38-2-44-13-24-6M-38 2-44 13-24 6" fill="#b891de" stroke="#7745b5" stroke-width="3"/>
+  </g>
+</svg>

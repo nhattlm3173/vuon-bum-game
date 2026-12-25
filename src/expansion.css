@@ -1,0 +1,1037 @@
+/* Menu and navigation */
+.art {
+  display: inline-block;
+  aspect-ratio: 1;
+  width: 3em;
+  flex: none;
+  background-repeat: no-repeat;
+}
+.title {
+  gap: 1.9vmin;
+  top: 48%;
+}
+.title .btn {
+  font-size: clamp(19px, min(2.47vw, 4.4vh), 54px);
+  width: 72%;
+  min-height: 2.23em;
+  padding-inline: 0.5em;
+}
+.title .btn svg {
+  width: 1.13em;
+  height: 1.13em;
+}
+.ocean {
+  background: linear-gradient(#9dfaff, #42deef 44%, #19bbef);
+  box-shadow:
+    inset 0 0.12em #d6fffe,
+    inset 0 calc(-1 * var(--lift)) #058cc9,
+    0 0.35vmin var(--ink),
+    0 0.85vmin 0.6vmin #0920344d;
+}
+.how,
+.balance,
+.dock span,
+.summary,
+#skills,
+.gun,
+.loadout,
+#notice {
+  background: #102549f5;
+  color: white;
+  border: 2px solid #fffc;
+  border-radius: 2em;
+  display: flex;
+  align-items: center;
+  gap: 0.44em;
+  box-shadow: 0 0.25em 0.5em #02274455;
+}
+.how {
+  padding: 0.42em 1.05em;
+  font-size: clamp(15px, 2.55vmin, 29px);
+}
+.dock {
+  display: flex;
+  align-items: end;
+  gap: 1.25vmin;
+  position: absolute;
+  bottom: 3vmin;
+  right: 3vmin;
+  z-index: 2;
+}
+.dock button {
+  background: transparent;
+  display: grid;
+  justify-items: center;
+  gap: 0;
+  padding: 0;
+  font-size: clamp(13px, 2.1vmin, 24px);
+}
+.dock .art {
+  width: 4.25em;
+  filter: drop-shadow(0 3px 1px #132949cc);
+  margin-bottom: -0.65em;
+  transition: rotate 0.2s;
+}
+.dock button:hover i {
+  rotate: 8deg;
+}
+.dock span {
+  min-width: 6em;
+  justify-content: center;
+  padding: 0.47em 0.6em 0.32em;
+  white-space: nowrap;
+  z-index: 1;
+  background: #142c51;
+  border-color: #fff3cc;
+}
+#pocket,
+.purse {
+  position: absolute;
+  top: 3vmin;
+  left: 3vmin;
+  z-index: 2;
+}
+.purse {
+  left: auto;
+  right: 3vmin;
+}
+.balance {
+  font-size: clamp(13px, 2.15vmin, 23px);
+  padding: 0.25em 0.85em 0.25em 0.34em;
+  gap: 0.38em;
+  border-color: #ffe0a4;
+}
+.balance svg {
+  width: 1.75em;
+  height: 1.75em;
+}
+.balance b {
+  font-size: 1.14em;
+}
+.tools [data-do='help'] {
+  display: none;
+}
+.danger-text {
+  background: none;
+  text-decoration: underline;
+  color: #973b34;
+}
+.selection-actions .btn {
+  min-width: 0;
+  font-size: clamp(15px, 3vmin, 34px);
+}
+.selection-actions .primary {
+  font-size: clamp(17px, 4vmin, 43px);
+}
+.panel.result {
+  font-size: min(2.25vmin, 20px);
+  width: min(24em, 92vw);
+  gap: 0.66em;
+  padding-block: 1.2em 1.6em;
+}
+.panel.result h2 {
+  font-size: 2.35em;
+}
+.result .btn {
+  font-size: 1.23em;
+}
+.winner.defeat i {
+  background-position: 66.6667% 100%;
+  animation: none !important;
+}
+.winner.defeat:after {
+  display: none;
+}
+/* Locations */
+#browse {
+  background: #072944b8;
+  backdrop-filter: blur(8px);
+  padding: 3.8vh 0;
+  gap: 3.4vmin;
+  overflow: auto;
+  justify-content: safe center;
+  font-size: clamp(14px, min(1.6vw, 2.28vh), 24px);
+}
+#browse > * {
+  flex-shrink: 0;
+}
+#browse h2 {
+  font-size: clamp(30px, 6.6vmin, 76px);
+  color: white;
+  -webkit-text-stroke: 0.14em var(--ink);
+  paint-order: stroke fill;
+  text-shadow: 0 0.085em var(--ink);
+}
+#browse h3 {
+  font: 800 1.45em/1.05 var(--display);
+  margin: 0;
+}
+.zones,
+.summary,
+.book {
+  width: min(92vw, 133vh, 1420px);
+}
+.zones {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25em;
+}
+.place,
+.campaign article,
+.book {
+  border: var(--stroke) solid var(--ink);
+  border-radius: 1.38em;
+  background: var(--cream);
+  box-shadow:
+    inset 0 -0.3em #edbc72,
+    0 0.28em var(--ink),
+    0 0.7em 0.75em #11254066;
+  padding: 0.32em;
+}
+.place[aria-pressed='true'] {
+  background: #ffdb42;
+  box-shadow:
+    0 0 0 0.24em #ffdf46,
+    0 0.6em 0.75em #14234977;
+}
+.landscape {
+  display: block;
+  position: relative;
+  aspect-ratio: 2.25;
+  overflow: hidden;
+  border-radius: 1.02em;
+}
+.landscape .art {
+  position: absolute;
+  width: 100%;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: scale 0.3s;
+}
+.place:hover i {
+  scale: 1.05;
+}
+.place strong {
+  display: block;
+  font-size: 1.4em;
+  padding: 0.43em 0 0.48em;
+}
+.summary {
+  border-radius: 1.45em;
+  padding: 0.75em 1.25em 0.9em;
+  gap: 0.9em;
+}
+.summary .btn {
+  margin-left: auto;
+  font-size: 1.3em;
+  min-width: 0;
+  color: var(--ink);
+}
+.summary b {
+  display: block;
+  font-size: 1.15em;
+}
+.summary small {
+  color: #e3f4ff;
+  font-size: 0.94em;
+}
+.campaign h3 {
+  padding: 0.62em 0.1em 0.35em;
+  text-align: center;
+}
+.campaign article {
+  padding-bottom: 0.9em;
+}
+.level {
+  display: flex;
+  align-items: center;
+  gap: 0.55em;
+  width: 95%;
+  margin: 0.45em auto 0;
+  border: 2px solid transparent;
+  background: #f3e6ca;
+  border-radius: 1em;
+  padding: 0.55em 0.5em;
+  text-align: left;
+  font-size: 1.09em;
+}
+.level span {
+  display: grid;
+  place-items: center;
+  width: 1.8em;
+  aspect-ratio: 1;
+  background: var(--ink);
+  border-radius: 50%;
+  color: white;
+}
+.level svg {
+  margin-left: auto;
+}
+button:disabled {
+  cursor: default;
+  filter: saturate(0.3);
+  opacity: 0.64;
+  transform: none;
+}
+.level[aria-pressed='true'],
+.book button[aria-pressed='true'] {
+  background: #ffd34c;
+  border-color: var(--ink);
+  color: var(--ink);
+}
+/* Equipment, skill and weapon books */
+.book {
+  padding: 1em 1.35em 1.6em;
+}
+.book nav,
+.hero-tabs,
+.outfits > div,
+.worn,
+.mannequin,
+.power {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.72em;
+}
+.book nav {
+  padding-bottom: 0.7em;
+  border-bottom: 2px solid #ecddc1;
+}
+.book nav button,
+.hero-tabs button,
+.rack button,
+.outfit {
+  border: 2px solid transparent;
+  background: #f4e7c9;
+  border-radius: 1em;
+  padding: 0.6em;
+}
+.book nav button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.44em;
+  font-size: 1.17em;
+  flex: 1;
+  padding: 0.3em;
+}
+.book nav .art {
+  width: 2.22em;
+}
+.hero-tabs {
+  padding: 0.85em 0;
+}
+.hero-tabs button {
+  min-width: 6em;
+  font-size: 1.08em;
+  padding: 0.4em;
+}
+.fitting,
+.arsenal {
+  display: grid;
+  grid-template-columns: 30% 1fr;
+  gap: 1.5em;
+  align-items: center;
+}
+.mannequin {
+  flex-direction: column;
+  padding: 1em 0.4em 1.2em;
+  border-radius: 1.35em;
+  background:
+    radial-gradient(#fffbeb99, #ffd67322),
+    url(/art/garden.webp) center / cover;
+}
+.mannequin h3,
+.short,
+.worn {
+  border-radius: 1em;
+  background: var(--ink);
+  color: white;
+  padding: 0.3em 0.8em;
+}
+.worn {
+  background: #006756;
+}
+.mannequin .btn {
+  font-size: 1.1em;
+  min-width: 0;
+}
+.model {
+  position: relative;
+  width: 88%;
+  aspect-ratio: 1;
+  max-width: 29vh;
+}
+.model:after {
+  content: '';
+  position: absolute;
+  inset: 89% 20% 1%;
+  background: #16325365;
+  border-radius: 50%;
+  filter: blur(3px);
+}
+.model i {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-size: 400% 200%;
+  position: relative;
+  z-index: 1;
+  animation:
+    try-on 4.8s step-end infinite,
+    bob 0.5s ease-in-out infinite;
+}
+@keyframes try-on {
+  0%,
+  95% {
+    background-position: 0 0;
+  }
+  24%,
+  35%,
+  46% {
+    background-position: 66.6667% 0;
+  }
+  29%,
+  40%,
+  51% {
+    background-position: 100% 0;
+  }
+  57% {
+    background-position: 0 100%;
+  }
+  74% {
+    background-position: 100% 100%;
+  }
+}
+@keyframes bob {
+  50% {
+    transform: translateY(-3%) scaleY(1.02);
+  }
+}
+.outfit {
+  width: 32%;
+  align-self: stretch;
+  padding: 0.38em 0.38em 0.95em;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 0.65em;
+}
+.outfit b {
+  font-size: 1.2em;
+  line-height: 1.08;
+}
+.outfit small {
+  margin-top: auto;
+  color: #483c32;
+  font:
+    900 0.97em 'Nunito Variable',
+    sans-serif;
+}
+.outfits p {
+  margin-top: 1em;
+  text-align: center;
+  color: #5d4f46;
+}
+.skill-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.8em;
+}
+.skill-list article {
+  border-radius: 1em;
+  background: #f8ebd0;
+  display: flex;
+  gap: 0.88em;
+  padding: 1em;
+  font-size: 0.91em;
+}
+.skill-list .art {
+  width: 4.2em;
+  align-self: center;
+}
+.skill-list kbd {
+  font-size: 0.66em;
+  padding: 0.08em 0.36em;
+}
+.skill-list small {
+  display: block;
+  color: #7a4a24;
+  font-weight: 900;
+  font-size: 0.94em;
+  margin: 0.46em 0;
+}
+.skill-list p + p {
+  margin-top: 0.36em;
+}
+.skill-list b {
+  color: #026871;
+  font-weight: 1000;
+}
+.arsenal {
+  margin-top: 1em;
+  grid-template-columns: 47% 1fr;
+}
+.rack {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5em;
+}
+.rack button {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  text-align: left;
+  font-size: 1.07em;
+}
+.rack .art {
+  width: 3.9em;
+}
+.arsenal article {
+  display: grid;
+  gap: 0.88em;
+}
+.arsenal h3 {
+  font-size: 2em !important;
+}
+.power {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 0.4em;
+}
+.power b {
+  font-size: 0.88em;
+  background: #154469;
+  color: white;
+  border-radius: 1em;
+  padding: 0.35em 0.8em;
+}
+.good {
+  color: #077455;
+}
+.weak {
+  color: #a04123;
+}
+/* Live combat HUD */
+#arena {
+  isolation: isolate;
+}
+#scenery {
+  z-index: -1;
+  position: absolute;
+  inset: -1%;
+  width: 102%;
+  height: 102%;
+  background: url(/art/scenes.webp) 0 0 /300% 200%;
+  filter: blur(4px) brightness(0.68);
+}
+#boss {
+  color: #ffbab0;
+}
+#boss:empty {
+  display: none;
+}
+#arena {
+  --board: min(97vw, 102dvh, 1248px);
+  --side: min(30dvh, 23vw, 350px);
+  padding-right: calc(var(--side) + 2vmin);
+}
+#skills {
+  position: absolute;
+  left: calc(50% + (var(--board) - var(--side)) / 2 + 1vmin);
+  width: var(--side);
+  flex-direction: column;
+  border-radius: 1.8em;
+  gap: 0.9em;
+  padding: 1em;
+  font-size: clamp(12px, min(1.45vw, 1.92vh), 24px);
+  align-items: stretch;
+}
+.bio,
+.powers button,
+.loadout,
+.gun {
+  display: flex;
+  align-items: center;
+}
+.bio {
+  gap: 0.75em;
+}
+.bio .portrait {
+  width: 4em;
+  border-radius: 50%;
+  border: 2px solid #fff9d5;
+}
+.bio strong {
+  display: block;
+  font: 800 1.65em/1.1 var(--display);
+}
+.bio span {
+  color: #b5e3ff;
+  font-size: 0.94em;
+}
+.bio.lit span {
+  color: #ffe553;
+}
+.mission {
+  display: grid;
+  gap: 0.3em;
+  background: #071b38;
+  padding: 0.66em;
+  border-radius: 1em;
+}
+.mission b {
+  color: #ffde68;
+}
+#alt {
+  color: #b5e3ff;
+}
+#alt:empty {
+  display: none;
+}
+.powers {
+  display: grid;
+  gap: 0.65em;
+}
+.powers button {
+  background: var(--cream);
+  position: relative;
+  border-radius: 1em;
+  color: var(--ink);
+  padding: 0.65em 0.46em;
+  gap: 0.56em;
+  text-align: left;
+}
+.powers button.waiting {
+  background: #b6cad8;
+}
+.powers button.waiting .art {
+  filter: grayscale(0.75);
+}
+.powers .art {
+  width: 2.85em;
+}
+.powers b,
+.powers small {
+  display: block;
+  line-height: 1.12;
+}
+.powers b {
+  font-size: 1.13em;
+}
+.powers small {
+  margin-top: 0.22em;
+  color: #344964;
+  font:
+    850 0.86em/1.14 'Nunito Variable',
+    sans-serif;
+}
+.powers kbd,
+.gun kbd {
+  font-size: 0.94em;
+  min-width: 1.55em;
+  padding: 0.14em 0.3em 0.25em;
+  margin-left: auto;
+}
+.powers button.aiming {
+  outline: 3px solid #ffdf45;
+}
+.energy {
+  position: relative;
+  background: #071c35;
+  border: 2px solid #bbf2ff;
+  border-radius: 1em;
+  overflow: hidden;
+  text-align: center;
+  padding: 0.2em;
+}
+.energy div {
+  position: absolute;
+  inset: 0;
+  transform-origin: left;
+  background: linear-gradient(#40eafe, #548afe);
+}
+.energy.full div {
+  background: linear-gradient(#ffed64, #ff8d00);
+}
+.energy.full {
+  animation: charged 0.7s alternate infinite;
+}
+@keyframes charged {
+  to {
+    box-shadow: 0 0 1em #ffcb04;
+  }
+}
+.energy b {
+  position: relative;
+  font-weight: 1000;
+  text-shadow:
+    0 1px 3px var(--ink),
+    0 0 2px var(--ink);
+}
+#notice,
+#spectate {
+  position: absolute;
+  bottom: 2%;
+  z-index: 2;
+  white-space: normal;
+  text-align: center;
+  padding: 0.45em 1em;
+  max-width: 95%;
+  pointer-events: none;
+}
+#spectate {
+  pointer-events: auto;
+}
+.running #board {
+  cursor: crosshair;
+}
+.loadout {
+  border: 0;
+  gap: 0.3em;
+  flex: 1.8;
+  padding: 0.22em;
+  border-radius: 1em;
+}
+.gun {
+  box-shadow: none;
+  background: none;
+  border: none;
+  justify-content: center;
+  gap: 0.36em;
+  flex: 1;
+  white-space: nowrap;
+  padding: 0.25em 0.48em;
+  border-radius: 0.88em;
+}
+.gun.active {
+  background: #ffcf3b;
+  color: var(--ink);
+}
+.gun .art {
+  width: 2.7em;
+}
+.gun kbd {
+  margin: 0;
+  color: var(--ink);
+}
+.gun strong {
+  display: block;
+  font-size: 0.94em;
+}
+#hud .gun small {
+  display: block;
+  font-weight: 1000;
+}
+.life {
+  gap: 0.35em;
+}
+#armor {
+  color: #106597;
+}
+@media (max-aspect-ratio: 14/10) {
+  #arena {
+    --board: min(73vw, 102dvh);
+    --side: 24vw;
+    padding-right: calc(var(--side) + 1vw);
+  }
+  #skills {
+    left: calc(50% + (var(--board) - var(--side)) / 2 + 0.65vw);
+    padding: 0.66em;
+  }
+  #hud {
+    font-size: min(1.63vw, 1.92vh);
+  }
+  #hud small:not(.gun small) {
+    display: none;
+  }
+}
+@media (max-aspect-ratio: 11/10) {
+  .title {
+    top: auto;
+    bottom: max(19%, 108px);
+    gap: 1.25vh;
+  }
+  .title .btn {
+    width: 100%;
+    font-size: clamp(17px, 2.55vh, 32px);
+  }
+  .dock {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: max(6.4%, 36px);
+    gap: 1.4vw;
+    width: max-content;
+  }
+  .dock button {
+    font-size: clamp(10px, 3.3vw, 17px);
+  }
+  .dock .art {
+    width: 3.8em;
+  }
+  .dock span {
+    min-width: 0;
+    padding: 0.45em 0.42em;
+  }
+  .how {
+    display: none;
+  }
+  .tools [data-do='help'] {
+    display: flex;
+  }
+  #menu:after {
+    inset: 45% 0 0;
+  }
+  #arena {
+    padding: 0;
+    --board: min(96vw, 80dvh);
+  }
+  #skills {
+    position: static;
+    width: var(--board);
+    padding: 0.6em;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5em;
+    border-radius: 1em;
+    font-size: clamp(11px, 2.2vw, 1.54vh);
+  }
+  .bio .portrait {
+    width: 3em;
+  }
+  .bio strong {
+    font-size: 1.26em;
+  }
+  .mission {
+    padding: 0.34em 0.65em;
+    gap: 0.1em;
+  }
+  .powers,
+  .energy {
+    grid-column: 1/-1;
+  }
+  .powers {
+    display: flex;
+    gap: 0.36em;
+  }
+  .powers button {
+    flex: 1;
+    padding: 0.55em 0.3em;
+    gap: 0.3em;
+  }
+  .powers kbd {
+    position: absolute;
+    left: -0.22em;
+    top: -0.35em;
+    font-size: 0.86em;
+  }
+  .powers .art {
+    width: 2.32em;
+  }
+  #hud {
+    font-size: min(2.66vw, 1.53vh);
+  }
+  #notice {
+    bottom: auto;
+    top: 0;
+    font-size: 12px;
+    padding: 0.24em 0.6em;
+  }
+  #spectate {
+    bottom: 1%;
+    flex-direction: row;
+  }
+  .selection-actions {
+    gap: 0.45em;
+  }
+  .selection-actions .btn {
+    padding-inline: 0.58em;
+    font-size: clamp(13px, 3.5vw, 24px);
+  }
+  #browse {
+    font-size: clamp(12px, 2vw, 18px);
+  }
+  .zones {
+    gap: 0.8em;
+  }
+}
+@media (max-width: 740px) {
+  .purse {
+    top: 2vmin;
+    right: 2vmin;
+  }
+  #browse {
+    padding-top: 5em;
+    font-size: 13px;
+  }
+  .zones.versus {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .place strong {
+    font-size: 1.15em;
+  }
+  .zones.campaign {
+    grid-template-columns: 1fr;
+  }
+  .campaign article {
+    padding: 0.6em;
+  }
+  .campaign .landscape {
+    display: none;
+  }
+  .campaign h3 {
+    padding: 0.2em;
+  }
+  .level {
+    width: 100%;
+    padding: 0.3em;
+  }
+  .summary {
+    gap: 0.44em;
+    position: sticky;
+    bottom: 0;
+    padding: 0.76em;
+  }
+  .summary .btn {
+    font-size: 1em;
+    padding-inline: 0.56em;
+  }
+  .summary .art {
+    display: none;
+  }
+  .book {
+    padding: 1em 0.6em;
+  }
+  .book nav {
+    gap: 0.18em;
+  }
+  .book nav button {
+    font-size: 0.9em;
+    flex-direction: column;
+    padding: 0.4em 0.1em;
+  }
+  .hero-tabs button {
+    min-width: 0;
+    flex: 1;
+  }
+  .fitting,
+  .arsenal,
+  .skill-list {
+    grid-template-columns: 1fr;
+  }
+  .model {
+    width: min(35vw, 22vh);
+  }
+  .mannequin {
+    padding: 0.65em;
+  }
+  .outfits > div {
+    gap: 0.32em;
+  }
+  .outfit b {
+    font-size: 1em;
+  }
+  .rack button {
+    padding: 0.28em;
+  }
+  .rack .art {
+    width: 2.6em;
+  }
+  .skill-list .art {
+    width: 3em;
+  }
+  .panel.result {
+    font-size: clamp(13px, 3vw, 16px);
+  }
+  .panel.result .btn {
+    min-width: 0;
+  }
+}
+@media (max-width: 550px) {
+  .gun .art {
+    width: 2em;
+  }
+  .gun strong {
+    font-size: 0.85em;
+  }
+  .gun {
+    padding: 0.18em;
+    gap: 0.14em;
+  }
+  .status.life {
+    flex: 0;
+    padding-inline: 0.4em;
+  }
+  .loadout {
+    gap: 0.12em;
+  }
+  .panel.help .row {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  #arena {
+    --board: min(94dvh, 71vw);
+  }
+  #skills {
+    font-size: clamp(9px, 2.5vh, 13px);
+    padding: 0.6em;
+  }
+  #hud {
+    font-size: min(2vh, 1.55vw);
+  }
+  .dock button {
+    font-size: 2.72vh;
+  }
+  .title .btn {
+    font-size: 4.3vh;
+  }
+  .title {
+    gap: 1.45vh;
+  }
+  .how {
+    font-size: 3vh;
+  }
+  #browse {
+    font-size: 11px;
+    padding: 2.8vh 0;
+  }
+  .zones {
+    gap: 0.75em;
+  }
+  .summary {
+    padding: 0.5em 1em;
+  }
+  .selection-actions .btn {
+    font-size: min(3.5vh, 2.8vw);
+  }
+  .selection-actions .primary {
+    font-size: 4.4vh;
+  }
+}
+@media (max-aspect-ratio: 11/10) and (min-aspect-ratio: 7/10) {
+  #arena {
+    --board: min(94vw, 72dvh);
+    padding-top: 3.5vh;
+  }
+}
+@media (max-height: 540px) and (min-aspect-ratio: 11/10) {
+  #skills {
+    gap: 0.45em;
+  }
+  .powers button {
+    padding: 0.38em;
+  }
+  .bio {
+    gap: 0.3em;
+  }
+  .mission {
+    padding: 0.48em;
+  }
+  #notice {
+    font-size: 12px;
+  }
+}
